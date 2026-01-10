@@ -15,6 +15,7 @@
 * Adds `isAdvancedMarkersAvailable()` method to check if advanced markers are supported.
 * Refactors marker architecture to support both legacy `Marker` and new `AdvancedMarker` types through unified controller interfaces.
 * Updates minimum supported SDK version to Flutter 3.35/Dart 3.9.
+* Adds support for WebAssembly (Wasm) compilation.
 
 ## 0.5.14+3
 
